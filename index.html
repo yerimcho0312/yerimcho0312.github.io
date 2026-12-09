@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Yerim Cho | Portfolio</title>
+<meta name="description" content="Portfolio of Yerim Cho, Computer Science student at Stony Brook University (SUNY Korea).">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE confident, friendly student engineer
+   IDEA an IT-engineer portfolio template the person chose: dark studio, purple glow, connector lines
+   PICTURE hero with framed portrait, social nodes on a wire, purple wave field
+   COLOUR near-black #0d0b12, violet #7c3aed, warm orange #f5a35c accent, light ink
+   TYPE Plus Jakarta Sans; LAYOUT sticky pill nav, full-width bands, cards in grids */
+:root{color-scheme:dark;--bg:#0b0910;--panel:#14111b;--line:#2a2433;--ink:#f4f1fa;--mute:#a9a1b8;--soft:#cbc4d8;--vio:#7c3aed;--vio2:#a855f7;--org:#f5a35c}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Plus Jakarta Sans",Inter,"Segoe UI",Helvetica,Arial,sans-serif;overflow-x:clip}
+a{color:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding:0 max(4vw,16px)}
+.band{padding:clamp(40px,6vw,84px) 0}
+h2{font-size:clamp(28px,3.4vw,40px);line-height:1.1;margin:0 0 28px;letter-spacing:-.5px;text-wrap:balance}
+.center{text-align:center}
+.card{background:linear-gradient(180deg,#17131f,#110e17);border:1px solid var(--line);border-radius:18px}
+.muted{color:var(--mute)}
+.tag{display:inline-block;padding:4px 12px;border-radius:999px;background:#1d1826;border:1px solid #2f2839;font-size:13px;color:#ddd6ea;white-space:nowrap}
+.ico{width:44px;height:44px;border-radius:12px;flex:none;display:grid;place-items:center;background:linear-gradient(135deg,var(--vio),#c084fc 60%,var(--org))}
+.ico svg{width:22px;height:22px;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:10px 24px;border-radius:999px;text-decoration:none;font-weight:600;font-size:15px;color:#fff;background:linear-gradient(90deg,var(--vio),var(--vio2) 55%,var(--org));border:0}
+.btn.ghost{background:transparent;border:1px solid #3a3146}
+a:focus-visible,.btn:focus-visible{outline:2px solid var(--org);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:20;background:rgba(11,9,16,.82);backdrop-filter:blur(10px);border-bottom:1px solid #1c1724}
+.bar{display:flex;align-items:center;gap:16px;height:68px}
+.logo{font-weight:800;font-size:22px;color:#a78bfa;text-decoration:none;letter-spacing:1px}
+.pill{display:flex;gap:2px;margin:0 auto;padding:5px;border:1px solid #3a3146;border-radius:999px;background:#120f18;overflow-x:auto;scrollbar-width:none}
+.pill a{flex:none;padding:7px 14px;border-radius:999px;text-decoration:none;font-size:14px;color:var(--soft)}
+.pill a:hover,.pill a.on{background:#241c33;color:#fff}
+.bar .btn{display:none}.pill{margin:0 0 0 auto}
+.bar.wrap,header .wrap{max-width:none}
+@media(max-width:560px){.bar{height:auto;flex-wrap:wrap;padding:10px 0}.pill{margin:0;width:100%}}
+</style>
+<header><div class="wrap bar">
+<a class="logo" href="#top">YC</a>
+<nav class="pill" aria-label="Sections">
+<a href="#about">About Me</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#objective">Objective</a><a href="#resume">Resume</a><a href="#cover">Cover Letter</a>
+</nav>
+<a class="btn" href="#contact">Contact Me</a>
+</div></header>
+
+<style>
+#top{position:relative;overflow:hidden}
+.hero{position:relative;width:100%;aspect-ratio:1200/640;max-height:calc(100vh - 68px);min-height:420px}
+.stage{position:absolute;left:50%;top:50%;width:1200px;height:640px;transform-origin:center;translate:-50% -50%}
+.waves{position:absolute;inset:0;width:100%;height:100%}
+.hello{position:absolute;left:56px;top:70px;font-size:108px;font-weight:700;letter-spacing:-3px;line-height:1}
+.tagline{position:absolute;left:60px;top:206px;width:280px;color:var(--soft);font-size:15px;line-height:1.5}
+.roles{position:absolute;left:60px;top:340px;font-size:23px}
+.roles div{height:72px}
+.portrait{position:absolute;left:432px;top:136px;width:340px;height:340px;border-radius:50%;padding:4px;background:linear-gradient(160deg,var(--vio2),var(--vio) 45%,var(--org));box-shadow:0 0 90px rgba(124,58,237,.5)}
+.portrait img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;border-radius:50%;display:block}
+.node{position:absolute;width:46px;height:46px;border:2.5px solid #fff;border-radius:10px;background:#0d0b12;display:grid;place-items:center;text-decoration:none}
+.node svg{width:22px;height:22px;fill:#fff}
+.iam{position:absolute;left:808px;top:368px;font-size:78px;font-weight:700;line-height:1;letter-spacing:-2px}
+.sub{position:absolute;left:812px;top:556px;color:var(--soft);font-size:15px}
+.heroM{display:none;padding:40px 0 56px;text-align:center}
+.heroM img{width:240px;height:240px;object-fit:cover;object-position:50% 20%;border-radius:50%;border:4px solid var(--vio2);box-shadow:0 0 60px rgba(124,58,237,.45)}
+.heroM h1{font-size:clamp(40px,11vw,60px);line-height:1.05;margin:20px 0 10px;letter-spacing:-1.5px}
+.hero{display:none}.heroM{display:block}
+@media(min-width:761px){.heroM{padding:72px 0 88px}.heroM h1{font-size:72px}}
+</style>
+<section id="top">
+<div class="hero" id="hero"><div class="stage" id="stage">
+<svg class="waves" id="waves" viewBox="0 0 1200 640" preserveAspectRatio="none"><defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#7c3aed"/><stop offset=".6" stop-color="#a855f7"/><stop offset="1" stop-color="#f5a35c"/></linearGradient><radialGradient id="glow" cx=".72" cy=".7" r=".6"><stop offset="0" stop-color="#7c3aed" stop-opacity=".28"/><stop offset="1" stop-color="#7c3aed" stop-opacity="0"/></radialGradient></defs><rect width="1200" height="640" fill="url(#glow)"/></svg>
+<svg class="waves" viewBox="0 0 1200 640"><g stroke="#fff" stroke-width="2" fill="none"><polyline points="350,126 702,126 702,196 790,256 880,276 1150,336"/><polyline points="40,384 200,384 236,364"/><polyline points="40,456 200,456 236,436"/></g><g fill="#fff"><circle cx="350" cy="126" r="5"/><circle cx="40" cy="384" r="4"/><circle cx="236" cy="364" r="4"/><circle cx="40" cy="456" r="4"/><circle cx="236" cy="436" r="4"/><circle cx="1150" cy="336" r="5"/></g></svg>
+<div class="hello">Hello,</div>
+<div class="tagline">Computer Science student at Stony Brook University (SUNY Korea)</div>
+<div class="roles"><div>Test Engineer</div><div>AI Developer</div><div>CS Student</div></div>
+<div class="portrait"><img src="photo.jpg" alt="Portrait of Yerim Cho"></div>
+<a class="node" style="left:679px;top:103px" href="https://github.com/yerimcho0312" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24"><path d="M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.9 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A11.5 11.5 0 0 0 23.5 12C23.5 5.7 18.3.5 12 .5z"/></svg></a>
+<a class="node" style="left:767px;top:233px" href="https://www.linkedin.com/in/yerimcho312" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V21h-4z"/></svg></a>
+<a class="node" style="left:857px;top:253px" href="#contact" aria-label="Contact"><svg viewBox="0 0 24 24"><path d="M2 5h20v14H2zm2 2v.5l8 5 8-5V7zm16 10V9.8l-8 5-8-5V17z"/></svg></a>
+<div class="iam">I am<br>Yerim Cho</div>
+<div class="sub">Aspiring aerospace software engineer</div>
+</div></div>
+<div class="heroM wrap">
+<img src="photo.jpg" alt="Portrait of Yerim Cho">
+<h1>Hello, I am Yerim Cho</h1>
+<p class="muted">Computer Science student at Stony Brook University (SUNY Korea) &middot; Test Engineer &middot; AI Developer</p>
+<a class="btn" href="#contact">Contact Me</a>
+</div>
+</section>
+
+<style>
+.about{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:32px;padding:clamp(22px,3vw,36px)}
+.about h2{margin-bottom:14px}
+.about p{margin:0 0 12px;color:var(--soft);font-size:16px}
+.side{display:grid;gap:16px;align-content:center}
+.mini{display:flex;align-items:center;gap:16px;padding:16px 18px}
+.mini b{display:block;font-size:16px}.mini span{font-size:14px;color:var(--mute)}
+@media(max-width:800px){.about{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="about" class="band"><div class="wrap">
+<div class="card about">
+<div>
+<h2>About Me</h2>
+<p>I am a passionate and highly motivated person who has gradually improved my performance, and my first semester as a senior showed that. This semester, I worked as an RA and as a work-study assistant on the Student Services Team, and I participated in several AI-related competitions. These experiences motivated me to try new things! I do not hesitate to take on new challenges, and I am always happy to learn and improve.</p>
+<p>With that mindset, I got an internship this winter as a test engineer, working on a tethered-drone project for defense applications. Through this internship, I became interested in the aerospace and defense field, and I started to think that I want to contribute to a defense company with software. I also love assisting students as an RA and on the Student Services Team, and I am glad to be part of these teams.</p>
+</div>
+<div class="side">
+<div class="card mini"><div class="ico"><svg viewBox="0 0 24 24"><path d="M2 12l8-3 4-7 2 1-2 7 6 2v2l-6 1 1 5-2 1-3-5-6 1z"/></svg></div><div><b>Test Engineer Intern</b><span>Tethered-drone testing for defense</span></div></div>
+<div class="card mini"><div class="ico"><svg viewBox="0 0 24 24"><rect x="5" y="7" width="14" height="12" rx="3"/><path d="M12 3v4M9 12h.01M15 12h.01M9 16h6"/></svg></div><div><b>AI Agent Developer</b><span>Python, Gemini &amp; Claude APIs, FastAPI</span></div></div>
+<div class="card mini"><div class="ico"><svg viewBox="0 0 24 24"><path d="M3 9l9-5 9 5-9 5z"/><path d="M7 11v5c3 2 7 2 10 0v-5"/></svg></div><div><b>B.S. Computer Science</b><span>Stony Brook University (SUNY Korea) &middot; May 2027</span></div></div>
+</div>
+</div>
+</div></section>
+
+<style>
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:24px;padding:22px 4px;border-bottom:1px solid var(--line)}
+.row:last-child{border-bottom:0}
+.row h3{margin:0 0 4px;font-size:19px;font-weight:600}
+.row .tags{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end;margin-bottom:10px}
+.row p{margin:0;color:var(--soft);text-align:right}
+@media(max-width:700px){.row{grid-template-columns:minmax(0,1fr)}.row p{text-align:left}.row .tags{justify-content:flex-start}}
+</style>
+<section id="experience" class="band"><div class="wrap">
+<h2 class="center">Engineering Success Stories</h2>
+<div class="row"><div><h3>Test Engineer Intern, Drone-NET Project &ndash; IDCITI (AI2S Lab, SUNY Korea)</h3><div class="muted">Dec 2026 &ndash; Present &middot; Incheon</div></div>
+<div><div class="tags"><span class="tag">Testing</span><span class="tag">Defense</span><span class="tag">Drones</span></div><p>Selected for a 3-intern team testing a tethered-drone net system for a defense rapid-acquisition submission. Run ground net, tethered-hover, and integrated system tests and measure net load and drone thrust.</p></div></div>
+<div class="row"><div><h3>CSE 114 Teaching Assistant &ndash; Computer Science Department</h3><div class="muted">Aug 2025 &ndash; Dec 2025 &middot; Incheon</div></div>
+<div><div class="tags"><span class="tag">Java</span><span class="tag">Teaching</span></div><p>Held office hours to help students with course concepts, programming assignments and problem solving.</p></div></div>
+</div></section>
+
+<style>
+.skills{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.sk{padding:22px}.sk b{display:block;font-size:18px;margin:16px 0 6px}.sk span{font-size:14px;color:var(--mute)}
+.projects{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.pj{overflow:hidden;display:flex;flex-direction:column}
+.mock{height:150px;position:relative;background:linear-gradient(135deg,#2a1450,#4c1d95 50%,#7c3aed);overflow:hidden}
+.win{position:absolute;inset:18px 18px -10px;background:#0f0c16;border-radius:12px 12px 0 0;border:1px solid #3b2a5c;padding:26px 16px 0;font:13px/1.65 ui-monospace,Menlo,Consolas,monospace;color:#c4b5fd;white-space:nowrap;overflow:hidden}
+.win::before{content:"\25CF \25CF \25CF";position:absolute;top:6px;left:12px;font-size:9px;color:#6b5a8a;letter-spacing:2px}
+.k{color:var(--org)}.s{color:#86efac}
+.bd{padding:18px 20px 22px}.bd h3{margin:0 0 4px;font-size:18px}.bd .muted{font-size:13px;margin-bottom:10px}.bd p{margin:0;font-size:15px;color:var(--soft)}
+@media(max-width:900px){.skills{grid-template-columns:repeat(2,minmax(0,1fr))}.projects{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.skills{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="projects" class="band"><div class="wrap">
+<h2 class="center">My Skills and Development</h2>
+<div class="skills">
+<div class="card sk"><div class="ico"><svg viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></svg></div><b>Programming</b><span>Python, Java, C, SQL</span></div>
+<div class="card sk"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2"/></svg></div><b>AI &amp; Backend</b><span>Claude &amp; Gemini APIs, FastAPI</span></div>
+<div class="card sk"><div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8"/></svg></div><b>Web &amp; Tools</b><span>React, Node.js, HTML/CSS, Git/GitHub, Render</span></div>
+<div class="card sk"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg></div><b>Languages</b><span>Korean (Native), English (Fluent)</span></div>
+</div>
+<h2 class="center" style="margin-top:64px">My Recent Projects</h2>
+<div class="projects">
+<article class="card pj"><div class="mock"><div class="win"><span class="k">graph</span> = StateGraph(<span class="s">"manager_lens"</span>)<br><span class="k">for</span> agent <span class="k">in</span> five_agents:<br>&nbsp;&nbsp;graph.add(agent)<br>verify(claims, sec_filings)</div></div>
+<div class="bd"><h3>Manager Lens</h3><div class="muted">KIC AI Agent Competition &middot; Solo &middot; Nov 2026 &ndash; Present</div><p>Building a 5-agent LangGraph workflow that checks a manager's claims against its SEC filings, with 5 red-flag rules (e.g., AUM mismatch, SEC actions, late filings) and a verifier that removes any sentence without a cited source.</p></div></article>
+<article class="card pj"><div class="mock"><div class="win">&gt; <span class="s">"Where is my order?"</span><br>&gt; checking delivery log&hellip;<br><span class="k">40</span> API tools &middot; <span class="k">55 KB</span> KB</div></div>
+<div class="bd"><h3>KakaoTalk Customer Service AI Agent</h3><div class="muted">AI TOP 100 Competition &middot; Solo &middot; Oct 2026</div><p>Built and deployed a support bot with Gemini and FastAPI; cross-checked 25 records from 8 AI-simulated stakeholders and fixed 11 defects, bringing replies under 5 minutes.</p></div></article>
+<article class="card pj"><div class="mock"><div class="win">[ ] Schedule board<br>[$] Expense tracker<br>[#] Gallery &middot; Profiles</div></div>
+<div class="bd"><h3>Travel Planning Web App</h3><div class="muted">CSE 316 Team Project &middot; Aug &ndash; Dec 2025</div><p>Team web app built with React, Node.js and SQL, featuring a schedule board, expense tracker, gallery and profiles.</p></div></article>
+</div>
+</div></section>
+
+<style>
+.obj{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:36px;align-items:center;padding:clamp(24px,4vw,48px);background:radial-gradient(600px 300px at 0% 0%,rgba(124,58,237,.25),transparent 70%),linear-gradient(180deg,#17131f,#110e17)}
+.obj img{width:100%;max-width:420px;height:auto;display:block}
+.kv{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 18px;margin:0 0 24px}
+.kv dt{color:var(--mute)}.kv dd{margin:0;font-weight:600}
+@media(max-width:800px){.obj{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="objective" class="band"><div class="wrap">
+<h2 class="center">Objective</h2>
+<div class="card obj">
+<img src="hanwha.png" alt="Hanwha Aerospace logo">
+<div>
+<dl class="kv">
+<dt>Position</dt><dd>R&amp;D &ndash; SW/Computer Science Intern (Hiring-Linked Internship)</dd>
+<dt>Division</dt><dd>LS Division</dd>
+<dt>Company</dt><dd>Hanwha Aerospace</dd>
+</dl>
+<a class="btn" href="https://hanwhaaerospace-recruit.com/jdebook/index.html#2@01-03@intern" target="_blank" rel="noopener">View job description &#8599;</a>
+</div>
+</div>
+</div></section>
+
+<style>
+.docs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.doc{padding:18px}
+.doc h2{font-size:28px;margin:4px 6px 16px}
+.doc img{width:100%;height:auto;display:block;border-radius:10px;background:#fff;box-shadow:0 20px 60px rgba(0,0,0,.45)}
+.doc .open{display:inline-block;margin:14px 6px 2px;font-size:14px;color:#c4b5fd}
+@media(max-width:800px){.docs{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band"><div class="wrap docs">
+<div id="resume" class="card doc"><h2>Resume</h2><img src="resume.jpg" alt="Resume of Yerim Cho, one page" loading="lazy"><a class="open" href="Resume_Yerim_Cho.pdf" target="_blank">Open PDF &#8599;</a></div>
+<div id="cover" class="card doc"><h2>Cover Letter</h2><img src="cover.jpg" alt="Cover letter to Hanwha Aerospace, one page" loading="lazy"><a class="open" href="Cover_Letter_Yerim_Cho.pdf" target="_blank">Open PDF &#8599;</a></div>
+</div></section>
+
+<style>
+.camp{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.svc{display:flex;gap:18px;padding:24px}
+.svc h3{margin:0 0 2px;font-size:18px}.svc .muted{font-size:14px;margin-bottom:8px}
+.svc ul{margin:0;padding-left:18px;color:var(--soft);font-size:15px}
+@media(max-width:760px){.camp{grid-template-columns:minmax(0,1fr)}}
+footer{border-top:1px solid var(--line);padding:48px 0 40px;background:radial-gradient(700px 300px at 100% 100%,rgba(124,58,237,.18),transparent 70%)}
+.foot{display:grid;grid-template-columns:minmax(0,1.6fr) repeat(2,minmax(0,1fr));gap:28px}
+.foot h4{margin:0 0 10px;font-size:15px}
+.foot a,.foot span{display:block;color:var(--soft);text-decoration:none;margin-bottom:6px;font-size:15px}
+@media(max-width:700px){.foot{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band"><div class="wrap">
+<h2>Campus Involvement &amp; Leadership</h2>
+<div class="camp">
+<div class="card svc"><div class="ico"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9H3z"/><path d="M9 20v-6h6v6"/></svg></div><div><h3>Residential Assistant (RA)</h3><div class="muted">Residential College Team &middot; Aug 2026 &ndash; Present</div><ul><li>Coordinate Welcome Week move-in</li><li>Host floor events</li><li>Connect residents with campus resources</li></ul></div></div>
+<div class="card svc"><div class="ico"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H8l-4 4z"/></svg></div><div><h3>Work-Study Assistant</h3><div class="muted">Student Services Team &middot; Sep 2026 &ndash; Present</div><ul><li>Handle bilingual (English/Korean) phone inquiries</li><li>Help club leaders with administrative steps</li><li>Support campus-wide events</li></ul></div></div>
+</div>
+</div></section>
+
+<footer id="contact"><div class="wrap foot">
+<div><a class="logo" href="#top">YC</a><span style="margin-top:12px">Yerim Cho &middot; Computer Science, Stony Brook University (SUNY Korea)</span><span class="muted">&copy; 2026 Yerim Cho</span></div>
+<div><h4>Social</h4><a href="https://www.linkedin.com/in/yerimcho312" target="_blank" rel="noopener">LinkedIn &#8599;</a><a href="https://github.com/yerimcho0312" target="_blank" rel="noopener">GitHub &#8599;</a></div>
+<div><h4>Contact</h4><a href="mailto:yrinjs@gmail.com">yrinjs@gmail.com</a><span>+82-10-5264-2547</span><span class="muted">Seoul, Korea</span></div>
+</div></footer>
+
+<script>
+{
+  const waves = document.getElementById('waves');
+  const ns = 'http://www.w3.org/2000/svg';
+  for (let i = 0; i < 34; i++) {
+    let d = '';
+    for (let x = -20; x <= 1220; x += 20) {
+      const y = 390 + i * 2.2 + Math.sin(x / 170 + i * .12) * (70 + i * 1.5) + Math.sin(x / 90 + i * .3) * 14 - x * .12;
+      d += (x < 0 ? 'M' : 'L') + x + ',' + y.toFixed(1) + ' ';
+    }
+    const p = document.createElementNS(ns, 'path');
+    p.setAttribute('d', d); p.setAttribute('fill', 'none'); p.setAttribute('stroke', 'url(#g)');
+    p.setAttribute('stroke-width', '1'); p.setAttribute('opacity', (0.12 + 0.012 * i).toFixed(3));
+    waves.appendChild(p);
+  }
+  const hero = document.getElementById('hero'), stage = document.getElementById('stage');
+  const fit = () => { const k = Math.min(hero.clientWidth / 1200, hero.clientHeight / 640); stage.style.scale = k; };
+  const heroObs = new ResizeObserver(fit); heroObs.observe(hero); fit();
+  const links = [...document.querySelectorAll('.pill a')];
+  const secObs = new IntersectionObserver(es => {
+    for (const e of es) if (e.isIntersecting) links.forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + e.target.id));
+  }, {rootMargin: '-45% 0px -50% 0px'});
+  ['about', 'experience', 'projects', 'objective', 'resume', 'cover'].forEach(id => { const el = document.getElementById(id); if (el) secObs.observe(el); });
+}
+</script>
+</body>
+</html>
